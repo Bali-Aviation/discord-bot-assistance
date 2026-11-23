@@ -1,0 +1,23 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment (sesuaikan dengan nama venv kamu)
+aviation_env/
+venv/
+.venv/
+env/
+
+# Environment variables (API Keys & Discord Token)
+.env
+.env.*
+
+# Jupyter Notebook & IDE
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
