@@ -10,6 +10,7 @@ TOKEN = os.getenv("DISCORD_TOKEN")
 COGS = [
     "commands.cogs.runway",
     "commands.cogs.schedule",
+    "commands.cogs.jetphotos",
 ]
 
 class AviationBot(commands.Bot):
